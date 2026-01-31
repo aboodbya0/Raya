@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "988798916560",
+    "project_id": "raya-1855a",
+    "storage_bucket": "raya-1855a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:988798916560:android:7408f0d570fe288c248bd5",
+        "android_client_info": {
+          "package_name": "com.example.raya"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCqk_kEZ1x-M--ZjDRY5IEsn88Cr79pvAQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
